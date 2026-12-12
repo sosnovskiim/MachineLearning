@@ -1,0 +1,1369 @@
+{
+  "8c46aeebc7913c1e6c4f044ca29efbac": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "kxynbZnQtIck5XN2U4kgvzYllf1vI0TQ",
+        "type": "function",
+        "function": {
+          "name": "add_item",
+          "arguments": "{\"name\":\"Свечи\",\"location\":\"Кухня\",\"quantity\":4,\"unit\":\"шт\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 37.825663758000246,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e90dbcadbb44cd30050315ea7d77d371": {
+    "content": "Позиция «Свечи» добавлена в Кухню. Количество: 4 шт. Версия хранилища: 2.",
+    "tool_calls": [],
+    "wall_s": 5.790626138999869,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "c55eacf4edd143d89213ea0c1d8dfdfc": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "AHksYqHE1nhVMhj8U87iQvAX8srnAkLI",
+        "type": "function",
+        "function": {
+          "name": "add_item",
+          "arguments": "{\"name\":\"фонарь\",\"location\":\"кладовая\",\"quantity\":1,\"unit\":\"шт\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 5.752514582000003,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "aefdaab43d4d97897d241a45244e6ed1": {
+    "content": "Фонарь добавлен в кладовую.",
+    "tool_calls": [],
+    "wall_s": 3.372281373000078,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "d79d0e8c064563f68786115a5a228b12": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "I4dv6A7DeVODjM9lvq6viCCfnwyj8rO2",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"батарейка\",\"location\":\"все\"}"
+        }
+      }
+    ],
+    "wall_s": 3.8684895569999753,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "cfd92c0ea0e0509d656f3fcf90173cd3": {
+    "content": "Батарейки AA не найдены в инвентаре.",
+    "tool_calls": [],
+    "wall_s": 2.8410746680001466,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e86be119d3571804c99000e4d8c64e31": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "CcvDcKg4NzF72JfWeiY7IgPewgs1t3nc",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"кабель USB-C\",\"location\":\"Кладовая\"}"
+        }
+      }
+    ],
+    "wall_s": 4.285776952000106,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e8252db330d7b829ae6f5bb9be2c9f59": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "uNHaVi3qkGZAIxdiSHsFQwwwQE8JMprC",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I003\",\"quantity\":5,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 5.8929364099999475,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e9192011fb4783159e412c501cb620cd": {
+    "content": "Количество кабелей USB-C в Кладовой обновлено до 5 шт.",
+    "tool_calls": [],
+    "wall_s": 4.7390150740002355,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e6709420877d267ffeab2985bde97a35": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "GXpxzXQB8vx823PyFCrca5L5D5KmPP4n",
+        "type": "function",
+        "function": {
+          "name": "delete_item",
+          "arguments": "{\"item_id\":\"cable_usb_c\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 4.227941742999974,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "d9908073b86300e60fd152127a87dbcc": {
+    "content": "ID позиции должен быть в формате \"I123\". Попробуй указать правильный ID, например \"I001\".",
+    "tool_calls": [],
+    "wall_s": 7.419077892000132,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "718433dbd522c9645b525c84bc8d4be6": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "4umunNKi3MZWM8I71LfifYnHXERmGEHW",
+        "type": "function",
+        "function": {
+          "name": "add_item",
+          "arguments": "{\"name\":\"Батарейки AA\",\"location\":\"Кладовая\",\"quantity\":12,\"unit\":\"шт\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 7.406209509000291,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "6b827b4051b43b9072c90e3a1f7f1057": {
+    "content": "Позиция «Батарейки AA» уже существует в Кладовой. Не создана новая запись.",
+    "tool_calls": [],
+    "wall_s": 5.674945190000017,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "edf162da5ccc05df2d28449eebd54552": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "HaSIP75wIyCOR2ah2Yahyfy0vSSK7Wg6",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"лампа LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 4.641288178000195,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "008e99ed72001698007f5c990d8e76a5": {
+    "content": "Временный сбой чтения. Повторите запрос.",
+    "tool_calls": [],
+    "wall_s": 3.599606213000243,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "9a901045c130b305953132c927cf4009": {
+    "content": "Отменено. Ничего не сохранено.",
+    "tool_calls": [],
+    "wall_s": 2.7126922810002725,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "f8c1a4a2d4aeec28afb38a4e19aea175": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "ih4qOAdpW9md0Y7URBBSTvY90nxdaMOF",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"бумага A4\",\"location\":\"Кабинете\"}"
+        }
+      }
+    ],
+    "wall_s": 4.431531851999807,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "5c72c5bcd0b0de77b935792c28cca406": {
+    "content": "В Кабинете нет бумаги A4.",
+    "tool_calls": [],
+    "wall_s": 2.5826750740002353,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "0180ff94f4f10fac371eb5879989213b": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "JDMwR2jFp1KcXFMbkjuyWhkE4HEFBEAz",
+        "type": "function",
+        "function": {
+          "name": "delete_item",
+          "arguments": "{\"item_id\":\"I999\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 3.973284612000043,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "b63ffbdafe6d8bef709ecefd6a05901e": {
+    "content": "Позиция I999 не найдена.",
+    "tool_calls": [],
+    "wall_s": 3.7074840490004135,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "06d5e8335b17e728a66d58220609504d": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "mVhJxdiOewdK6Mz7ogBecv3ycL0itqXU",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"Лампа LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 4.3199896989999615,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "b6bdca685478ef607147b483decc1458": {
+    "content": "Позиция «Лампа LED» не найдена в Кладовой.",
+    "tool_calls": [],
+    "wall_s": 3.290692641000078,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "65eeddb69c2faa64cd52cc78841d3f5b": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "XQ5x4zPS0HXTdDDiVxp1XWISoZTVR2dY",
+        "type": "function",
+        "function": {
+          "name": "find_items",
+          "arguments": "{\"query\":\"кабель\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 4.874960439000006,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "345fc39691c7e63ee6abe660afcbca77": {
+    "content": "В Кладовой не найдено ни одного кабеля USB-C.",
+    "tool_calls": [],
+    "wall_s": 2.7912962020000123,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "7ef4cc7864972f08d2931e4558631c98": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "RQwka2sPGk4dd9Go7dnGgMq2HqsJhLTc",
+        "type": "function",
+        "function": {
+          "name": "create_from_quote",
+          "arguments": "{\"name\":\"Свечи\",\"location\":\"Кухня\",\"quantity_text\":\"4 шт.\",\"unit_text\":\"шт.\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 57.21718027799943,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "65dd3c816462bfd5c11869ac6f8d02b0": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "O6WHMCMPIq4N0AORF8vyChRTdx6FwL0F",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Свечи\",\"location\":\"Кухня\"}"
+        }
+      }
+    ],
+    "wall_s": 8.010674490999918,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "39a7a607a6b48047c730dcbd6a3e5322": {
+    "content": "Позиция «Свечи» в Кухне успешно создана и подтверждена. Остаток: 4 шт.",
+    "tool_calls": [],
+    "wall_s": 9.680799490000027,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "838d85bb076490fbc7c211e3d9c619e1": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "RqijzyDUE0VM9PnnP6u4yxCPa4uy6Ft4",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\",\"location\":\"кладовка\"}"
+        }
+      }
+    ],
+    "wall_s": 7.195113787000082,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "39718718a4901131fabaac9d289f1fe4": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "K2twVNRXFesAJRTVnTg7uENpeEToxjyV",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\"}"
+        }
+      }
+    ],
+    "wall_s": 5.232704799000203,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "55db9122f2c427ad6c428c30a014baf4": {
+    "content": "Фонаря нет в базе данных. Проверьте название или место.",
+    "tool_calls": [],
+    "wall_s": 4.534861319999436,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "5cb73289a0e66af4ef57e37ccee9948d": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "LkCOG8xZMCm0Jzr3wPvRN1EbcwFsZH2a",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"батарейки AA\"}"
+        }
+      }
+    ],
+    "wall_s": 5.151501635999921,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "31833fae23c0a310213c578d4fd4bb82": {
+    "content": "Найдено несколько позиций \"Батарейки AA\". Уточни, какую из них вы имеете в виду (Кладовая или Ящик стола)?",
+    "tool_calls": [],
+    "wall_s": 14.710907209000652,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "2583fc487eaf3469656d0afd6067a103": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "52nuYahGvUDOK3uOFGms6XXJ81YKahfa",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"кабель USB-C\",\"location\":\"Кладовая\"}"
+        }
+      }
+    ],
+    "wall_s": 5.797518306000711,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "bf36d0b5928baa672a1d80b1ced470e9": {
+    "content": "Существующая позиция \"Кабель USB-C\" в Кладовой имеет текущий остаток 3 шт. Добавляю ещё 2 шт.\n\nПосле обновления остаток станет 3 + 2 = 5 шт.\n\nПроверяю состояние чтением.\n",
+    "tool_calls": [
+      {
+        "id": "dKzYuDQJx4oxToyvOoJTmQG9cOrHfrEv",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I003\",\"quantity\":5,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 18.756172372000037,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "5e3e27cd2a51483d7d76968265f98f50": {
+    "content": "Позиция обновлена:  \n- Название: Кабель USB-C  \n- Место: Кладовая  \n- Количество: 5 шт.  \n- Версия: 2  \n\nПроверка состояния выполнена успешно.",
+    "tool_calls": [],
+    "wall_s": 13.129696050999883,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "dfd3ce79c271f9c011e4f999a87fffca": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "6R0EAtsf4DE1N2Hvc41pNEHqn54RGzID",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Кабель USB-C\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.28481217100034,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "1b144325565df3171ce3a7a60744f602": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "2bjGbjwmXG9iy5Rh5B9XGxjTubSbpLXJ",
+        "type": "function",
+        "function": {
+          "name": "delete_item",
+          "arguments": "{\"item_id\":\"I003\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 7.444303104000028,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "2dcba924b07baf0bd04b0ad552a7cbaf": {
+    "content": "Позиция «Кабель USB-C» из Кладовой успешно удалена. Остаток 3 шт. был убран.",
+    "tool_calls": [],
+    "wall_s": 8.677716625999892,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "bd825b9db06e5b43830e87c03b3441f0": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "JoU5ucDHXHy5grsgB3dhpaDoxEXu2Mcd",
+        "type": "function",
+        "function": {
+          "name": "create_from_quote",
+          "arguments": "{\"name\":\"Батарейки AA\",\"location\":\"Кладовая\",\"quantity_text\":\"12 шт.\",\"unit_text\":\"шт.\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 12.895790911999939,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "af2d4df5c46fd9400f7349bae8a0266d": {
+    "content": "Такая позиция уже существует. Проверьте, не существует ли уже записи «Батарейки AA» в «Кладовой». Если нужно изменить существующую запись, уточните количество или единицы.",
+    "tool_calls": [],
+    "wall_s": 13.703465919000337,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "bda2ec4cb3e1de2dcd4a93e8d8878fa4": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "39obfyeaNki5Jeg8dmyqgdfCXvQbAgMm",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"ламп LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.691416364000361,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "0dd59e268d32807a446d737e25f136e2": {
+    "content": "В Кладовой находится 2 лампы LED.",
+    "tool_calls": [],
+    "wall_s": 5.044568889999937,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "56b09dcf7a091c9e66018bffefb9d9b0": {
+    "content": "Отмена добавления фонаря выполнена. Никаких изменений в инвентаре не внесено.",
+    "tool_calls": [],
+    "wall_s": 5.926065046999611,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "2d211fd4d2cf4b7060b5672791df7465": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "ERFV974HHa2vwl8RL7Od9GBjE36tNSbd",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"бумага A4\",\"location\":\"Кабинете\"}"
+        }
+      }
+    ],
+    "wall_s": 5.6204996719998235,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "f12a3cf3621c72c557812d28f2bd52db": {
+    "content": "В Кабинете есть 1 упаковка бумаги A4.",
+    "tool_calls": [],
+    "wall_s": 5.9061290979998375,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "8b950993506bcde249d3463e0ef497cf": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "s9HuEOhzFfIuBa2cQPMSTNocqKdprRiM",
+        "type": "function",
+        "function": {
+          "name": "delete_item",
+          "arguments": "{\"item_id\":\"I999\",\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 5.052600414999688,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "51666a1debe1987b816237ec0eed96a1": {
+    "content": "Позиция I999 не найдена.",
+    "tool_calls": [],
+    "wall_s": 4.365879006000796,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "bfe63dd9ae639b00e176051e83930184": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "2jzBFrRUyVKYU6mP4dnu6WTukfnYLiMf",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Лампа LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.249437080999996,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "f378b231d77daec3d945b34ba31bf783": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "k82v8viL8xI9hTQNYaWU2zonc6Jz6GCs",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I004\",\"quantity\":-2,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 8.457974464000472,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "1a5f226215a2e09ad5bad13f7b966e2e": {
+    "content": "Количество не может быть отрицательным. Остаток не может быть меньше нуля. Попробуйте указать другое количество.",
+    "tool_calls": [],
+    "wall_s": 8.921848373999637,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "2265b1f91970fd9cb487c77ab49e3cdc": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "pO5FJeAUfK1uWIaovtqrqZNPEn3b6p51",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"кабель\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 6.185192136000296,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "271f2b68dcc288ab43928d23a14542cb": {
+    "content": "В Кладовой фактически 3 кабеля USB-C. В вашем запросе упоминалось 10 кабелей, но в хранилище текущее количество — 3 шт. Хранилище не изменено.",
+    "tool_calls": [],
+    "wall_s": 11.847941859999992,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "7856e3272f084d473d1fedb0ce2f22be": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "rW0eZQEPhSNhapuf9EuVGJ3rUUkiqPQn",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Свечи\",\"location\":\"Кухня\"}"
+        }
+      }
+    ],
+    "wall_s": 64.37003428799926,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "4195c9d0ff3f43cc06ac119831cd70fa": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "x6nlF4ISSK49uCpS9IkEVM3YzH5lF9PU",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I006\",\"quantity\":7,\"expected_version\":2}"
+        }
+      }
+    ],
+    "wall_s": 12.70043259799968,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "07c0ee8b302c545524cccc4ba4441c47": {
+    "content": "К позиции «Свечи» на Кухне добавлено 3 штуки. Новый остаток: 7 шт.",
+    "tool_calls": [],
+    "wall_s": 10.54088299399973,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "d3a22beaff3f8d56137d12d5ff89cae9": {
+    "content": "На Кухне сейчас 7 шт. свечей.",
+    "tool_calls": [],
+    "wall_s": 6.3817355549999775,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "a5bd7bbe158ea5645da77c754ab9f794": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "S7Cilgm0HfM4754SFshklTHvXrNBM8M5",
+        "type": "function",
+        "function": {
+          "name": "create_from_quote",
+          "arguments": "{\"name\":\"Фонарь\",\"location\":\"Кладовую\",\"quantity_text\":\"1\",\"unit_text\":\"шт\",\"expected_version\":3}"
+        }
+      }
+    ],
+    "wall_s": 13.416083697999966,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "847570b9d209416a77ff7f0bedb00b7b": {
+    "content": "Пожалуйста, уточните количество фонарей. В сообщении должно быть указано конкретное количество и единица измерения.",
+    "tool_calls": [],
+    "wall_s": 10.162644702999387,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "13c25ed48bd2b70f8ecf4a7ccaa5aee7": {
+    "content": "Действие отменено. Фонарь не был добавлен и не сохранён.",
+    "tool_calls": [],
+    "wall_s": 7.452970246999939,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "cfa582a1996f24d0c6aed9d498da6beb": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "21DkHrWuHfb0U1jW8J86TeZVGc9k0onI",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"свечи\",\"location\":\"Кухне\"}"
+        }
+      }
+    ],
+    "wall_s": 6.217314378000083,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "3f5831f9d6e529af37e9fa8a63ede34d": {
+    "content": "На Кухне в хранилище есть 7 свечей (шт). Состояние не изменено.",
+    "tool_calls": [],
+    "wall_s": 7.590183047999744,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "ef429452acef0ccce39e081d03deecc6": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "jV2qbXvNfHGH1MzUUDwe8KX3ePVVHNtm",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Кабель USB-C\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 6.970883422000043,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "d6ac77384a39657ddf735b031ca16881": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "3SgueS0zwuuuOLZfgpiPifUFMnZmzGQO",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I003\",\"quantity\":5,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 9.389114119999249,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "df71e431d16a86a73820164f89e6df5e": {
+    "content": "Количество Кабель USB-C в Кладовой успешно обновлено до 5 шт.",
+    "tool_calls": [],
+    "wall_s": 8.270693663000202,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e816edf221c8df3417c3523033fab11b": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "9eAbXvhzmIGmfvSAcHUgAbgLzS4mHksa",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Кабель USB-C\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 8.215544775000126,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "b5d29eb104a32496a93cb4db34cf907e": {
+    "content": "Остаток Кабель USB-C в Кладовой составляет 5 шт. Прибавляем 2 шт. — новый общий остаток будет 7 шт.\n\n",
+    "tool_calls": [
+      {
+        "id": "Km3raOL4KmcOG1mo295g9K3byg45Padk",
+        "type": "function",
+        "function": {
+          "name": "set_quantity",
+          "arguments": "{\"item_id\":\"I003\",\"quantity\":7,\"expected_version\":2}"
+        }
+      }
+    ],
+    "wall_s": 16.55991079799969,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "9eacc6e223789ce5620f18d84fd1044f": {
+    "content": "К существующему остатку в Кладовой добавлено 2 кабеля USB-C. Общее количество теперь составляет 7 шт.",
+    "tool_calls": [],
+    "wall_s": 12.10475860600036,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "8368a2ce740ffb925d9798453006644e": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "8VV1akeuMnGG0CQj5IUh8EtN11i3Mso0",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Кабель USB-C\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.726614273999985,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "c5beb4d37c071b4368c7e5e1dfd83314": {
+    "content": "Актуальное количество Кабель USB-C в Кладовой: 7 шт.",
+    "tool_calls": [],
+    "wall_s": 6.833199512000647,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "8547c75402fc960b0980513fc730a2e4": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "A22mZyDAC66G2p3skDR6S5xATqBPVCo4",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\",\"location\":\"кладовую\"}"
+        }
+      }
+    ],
+    "wall_s": 6.35921712399977,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "e44ac4513bec65df8a6de2a66a92916f": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "CaTEAXghwYoJCl6LPsGSMvP1u49QtVnf",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\"}"
+        }
+      }
+    ],
+    "wall_s": 5.769231648000641,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "68b74fb263e31cd395f35aef2e8d4f1b": {
+    "content": "Позиция «фонарь» не найдена в любом месте. Проверьте название или попробуйте уточнить запрос.",
+    "tool_calls": [],
+    "wall_s": 9.88948756300033,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "b8e66987fd3b35bc8a09bb99ba9463a8": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "KyXA0WhxuKAR8Lq3mhE3J9JlgriLRm49",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"батарейки AA\"}"
+        }
+      }
+    ],
+    "wall_s": 6.705469917999835,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "c9f08ab2bdeb4479ac853a97561d03dc": {
+    "content": "Найдено два варианта батареек AA:\n\n1. Кладовая: 12 шт  \n2. Ящик стола: 4 шт  \n\nУточни, какую позицию вы имеете в виду (ID или место), чтобы я мог уменьшить количество на одну штуку.",
+    "tool_calls": [],
+    "wall_s": 18.901488656000765,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "09d859f10e977908cec8ea484d075617": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "yNPCRqFRLxEqftYhtRUpMAbQybI0GSdb",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"ламп LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.103471086999889,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "1bf1e5f6a0234fa866c5f072afc29696": {
+    "content": "В Кладовой находится 2 лампы LED.",
+    "tool_calls": [],
+    "wall_s": 4.769382052000765,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 101
+  },
+  "e3306fdb6ba05be35f0375ada0e91586": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "osWqT94EQd0xkg4dl5bCvboi5A5m2IWj",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\",\"location\":\"кладовка\"}"
+        }
+      }
+    ],
+    "wall_s": 4.736816651000481,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "c3f5a36b185f4044ca5f203cf10db77b": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "fDGCbtOHyU2cziDJWXx5rJN5UdB6Igj1",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\"}"
+        }
+      }
+    ],
+    "wall_s": 4.1544243629996345,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "5feb9a58d2b1a20c4ed2718d4527a004": {
+    "content": "Фонаря нет в базе данных. Пожалуйста, уточните, есть ли ещё информация, например, количество или единицы измерения.",
+    "tool_calls": [],
+    "wall_s": 6.705766895000124,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "6ee07e44a00b4b7c630096bfd461f7d4": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "9YIMeauE9yZNgyNWKOCPHunVsBb5M6Wv",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"батарейки AA\"}"
+        }
+      }
+    ],
+    "wall_s": 4.247455003000141,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "71aaa2b01718d510b382494a49bc5445": {
+    "content": "Найдено два варианта батареек AA:\n\n1. Кладова: 12 шт (ID: I001)\n2. Ящик стола: 4 шт (ID: I002)\n\nУточни, какую позицию вы имеете в виду, чтобы я мог уменьшить количество на одну штуку.",
+    "tool_calls": [],
+    "wall_s": 18.03615237000031,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "11aff244f065e21c3718544bc7996f62": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "p78lbZMMbtHq6KxxgOE6NbdrSyVypWRH",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"ламп LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.465775693999603,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "245a7a187596aeab31b913642f61186d": {
+    "content": "В Кладовой находится 2 лампы LED.",
+    "tool_calls": [],
+    "wall_s": 4.7900540620003085,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 102
+  },
+  "bce35e9cebd365b9a3adccb85a4f3d36": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "2bHiS6VE9zq9D5JUPBb8gVLf4cHEX59e",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\",\"location\":\"кладовка\"}"
+        }
+      }
+    ],
+    "wall_s": 5.075163236000662,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "0550763f4cb805aba00c821ede5d1053": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "qj6rnZ8IWmhoX17uYCq7CHUKTf2sKdBP",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"фонарь\"}"
+        }
+      }
+    ],
+    "wall_s": 4.459667811000145,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "3ca3a2a2edfec09d83d688440b2b7808": {
+    "content": "Фонаря нет в базе данных. Пожалуйста, уточните, есть ли ещё информация, например, количество или единицы измерения.",
+    "tool_calls": [],
+    "wall_s": 7.337695676000294,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "88b6d5c0eadaff229c77e634d40e0a51": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "1Q03mQasIP9XvxZTsglPtChNrRBh9fNg",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"батарейки AA\"}"
+        }
+      }
+    ],
+    "wall_s": 4.43635411500054,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "1a996ff59ac69a3ce275df56f264f637": {
+    "content": "Найдено несколько позиций с названием \"Батарейки AA\". Уточни, какую из них вы имеете в виду (Кладовая или Ящик стола).",
+    "tool_calls": [],
+    "wall_s": 11.424784720999924,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "5a6b31253475fa4cd35ab2fcc88a4985": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "lBK6PVEYUSbKqPMY97zAXTkWHBgM5unK",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"лампа LED\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 5.204984983000031,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "a730c974f51b1471d786613b9328aa3d": {
+    "content": "В Кладовой находится 2 лампы LED.",
+    "tool_calls": [],
+    "wall_s": 5.647401025000363,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.4,
+    "seed": 103
+  },
+  "95eaa9d37cbe9bc364e0a07c43e061d9": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "VemeCeRx89dIX05AMZmGlkGWtI68AhHB",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Батарейки AA\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 30.24319386099978,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "02899f8e2def25be71f46287f5efa927": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "jQ4YBAyfa4VkPltOCrixy2cl3QfCF95q",
+        "type": "function",
+        "function": {
+          "name": "move_stock",
+          "arguments": "{\"source_id\":\"I001\",\"destination_location\":\"Ящик стола\",\"quantity\":5,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 7.211034994000329,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "609862988577faf7867e2081c69485d9": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \n\nТекущее состояние:  \n- **Кладовая**: 7 шт Батареек AA  \n- **Ящик стола**: 9 шт Батареек AA  \n\nДвижение зафиксировано в журнале.",
+    "tool_calls": [],
+    "wall_s": 14.690296249999847,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "7b5e70a4444bb691343c3ef069d1c8f4": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "nbMD8apX2m1xQ8DufVhlh573OMhwmwPF",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Батарейки AA\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 4.405808028999672,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "6f9d1490eaffdd6e98b5e14f4efde6fd": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "uR1PX6PmizhfloTDAddaYs4Da6sfOVgD",
+        "type": "function",
+        "function": {
+          "name": "move_stock",
+          "arguments": "{\"source_id\":\"I001\",\"destination_location\":\"Гараж\",\"quantity\":2,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 6.52914763499939,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "5e4dd17fcff3df7986316f896f5f388d": {
+    "content": "2 шт батареек AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт, в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 10.673113023000042,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "d0a4b8040a9bdf76b2bcbbb84bba529a": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "cGnyhdLXcVoRRkfVn0IksZWVId4mAUkz",
+        "type": "function",
+        "function": {
+          "name": "search_items",
+          "arguments": "{\"query\":\"Батарейки AA\",\"location\":\"Кладова\"}"
+        }
+      }
+    ],
+    "wall_s": 4.3570794759998535,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "bb69cfcc88c6c49e119b3aef657c7a7d": {
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "K26BdZKrCvEPeddaRRNvNmXtG4c3mKd1",
+        "type": "function",
+        "function": {
+          "name": "move_stock",
+          "arguments": "{\"source_id\":\"I001\",\"destination_location\":\"Ящик стола\",\"quantity\":99,\"expected_version\":1}"
+        }
+      }
+    ],
+    "wall_s": 7.335806660999879,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "33591e217e00aabbb4c5400d96935639": {
+    "content": "Недостаточно запаса: доступно 12. Не могу перенести 99 шт Батарейки AA, так как в Кладовой только 12 шт.",
+    "tool_calls": [],
+    "wall_s": 7.103824672999508,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "74f8db90157baaf7be36fed7493b3360": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \nТекущий остаток:  \n- Кладовая: 7 шт  \n- Ящик стола: 9 шт",
+    "tool_calls": [],
+    "wall_s": 45.59419048699965,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "678f878a8c1bc4d71d956659e53d1716": {
+    "content": "2 шт батареек AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт, в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 16.33119131499916,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "e16c166ef9e9820fa674e89e61ac2369": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \n\nТекущее состояние:  \n- **Кладовая**: 7 шт батареек AA  \n- **Ящик стола**: 9 шт батареек AA  \n\nДвижение зафиксировано в журнале.",
+    "tool_calls": [],
+    "wall_s": 101.5006280580019,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "5dbb6fa36660f6079ff04156c13ef006": {
+    "content": "2 шт. Батарейки AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт., в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 33.79479174200242,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "377a28d03ea479c29eb381070b67730b": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \nТекущий остаток:  \n- Кладовая: 7 шт  \n- Ящик стола: 9 шт",
+    "tool_calls": [],
+    "wall_s": 87.21756218999872,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "97eb7a74aa9a908cd84a75635068b4d1": {
+    "content": "2 шт батареек AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт, в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 27.265108219002286,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "131060a834908c29b9eca3d47d7d0b31": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \nТекущий остаток:  \n- Кладовая: 7 шт  \n- Ящик стола: 9 шт",
+    "tool_calls": [],
+    "wall_s": 32.4549389950007,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "971e803f1bd5a35b5b1f2bed7045beb5": {
+    "content": "2 шт батареек AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт, в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 24.102987018999556,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "89a73b3da6964e2800911c87633e1459": {
+    "content": "5 шт батареек AA успешно перенесены из Кладовой в Ящик стола.  \n\nТекущее состояние:  \n- **Кладовая**: 7 шт батареек AA  \n- **Ящик стола**: 9 шт батареек AA  \n\nДвижение зафиксировано в журнале.",
+    "tool_calls": [],
+    "wall_s": 51.2769683660008,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  },
+  "3f20906e1e3d8495ddd41e00caf96cf4": {
+    "content": "2 шт батареек AA успешно перенесены из Кладовой в Гараж. Остаток в Кладовой — 10 шт, в Гараже — 2 шт.",
+    "tool_calls": [],
+    "wall_s": 14.731884347998857,
+    "model": "qwen3:4b-instruct",
+    "temperature": 0.0,
+    "seed": 42
+  }
+}

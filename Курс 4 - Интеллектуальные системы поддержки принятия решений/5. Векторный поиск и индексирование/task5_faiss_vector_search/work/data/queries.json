@@ -1,0 +1,249 @@
+[
+  {
+    "id": 1,
+    "difficulty": "simple",
+    "text": "kmeans clustering",
+    "relevant_ids": [
+      "clustering"
+    ]
+  },
+  {
+    "id": 2,
+    "difficulty": "simple",
+    "text": "random forest classifier",
+    "relevant_ids": [
+      "ensemble"
+    ]
+  },
+  {
+    "id": 3,
+    "difficulty": "simple",
+    "text": "support vector machine",
+    "relevant_ids": [
+      "svm"
+    ]
+  },
+  {
+    "id": 4,
+    "difficulty": "simple",
+    "text": "principal component analysis",
+    "relevant_ids": [
+      "decomposition"
+    ]
+  },
+  {
+    "id": 5,
+    "difficulty": "simple",
+    "text": "grid search hyperparameter tuning",
+    "relevant_ids": [
+      "grid_search"
+    ]
+  },
+  {
+    "id": 6,
+    "difficulty": "simple",
+    "text": "cross-validation",
+    "relevant_ids": [
+      "cross_validation"
+    ]
+  },
+  {
+    "id": 7,
+    "difficulty": "simple",
+    "text": "naive bayes classifier",
+    "relevant_ids": [
+      "naive_bayes"
+    ]
+  },
+  {
+    "id": 8,
+    "difficulty": "simple",
+    "text": "decision tree classifier",
+    "relevant_ids": [
+      "tree"
+    ]
+  },
+  {
+    "id": 9,
+    "difficulty": "simple",
+    "text": "k-nearest neighbors algorithm",
+    "relevant_ids": [
+      "neighbors"
+    ]
+  },
+  {
+    "id": 10,
+    "difficulty": "simple",
+    "text": "gradient boosting",
+    "relevant_ids": [
+      "ensemble"
+    ]
+  },
+  {
+    "id": 11,
+    "difficulty": "medium",
+    "text": "how to fill missing values in a dataset",
+    "relevant_ids": [
+      "impute"
+    ]
+  },
+  {
+    "id": 12,
+    "difficulty": "medium",
+    "text": "finding groups of similar items in data",
+    "relevant_ids": [
+      "clustering"
+    ]
+  },
+  {
+    "id": 13,
+    "difficulty": "medium",
+    "text": "converting categorical features into numbers",
+    "relevant_ids": [
+      "preprocessing"
+    ]
+  },
+  {
+    "id": 14,
+    "difficulty": "medium",
+    "text": "evaluating performance of a classification model",
+    "relevant_ids": [
+      "model_evaluation",
+      "metrics"
+    ]
+  },
+  {
+    "id": 15,
+    "difficulty": "medium",
+    "text": "selecting the most important features",
+    "relevant_ids": [
+      "feature_selection"
+    ]
+  },
+  {
+    "id": 16,
+    "difficulty": "medium",
+    "text": "combining predictions of multiple models",
+    "relevant_ids": [
+      "ensemble"
+    ]
+  },
+  {
+    "id": 17,
+    "difficulty": "medium",
+    "text": "handling multiclass classification tasks",
+    "relevant_ids": [
+      "multiclass"
+    ]
+  },
+  {
+    "id": 18,
+    "difficulty": "medium",
+    "text": "handling datasets with unequal class sizes",
+    "relevant_ids": [
+      "common_pitfalls"
+    ]
+  },
+  {
+    "id": 19,
+    "difficulty": "medium",
+    "text": "preparing data before fitting a model",
+    "relevant_ids": [
+      "preprocessing"
+    ]
+  },
+  {
+    "id": 20,
+    "difficulty": "medium",
+    "text": "comparing different models using statistics",
+    "relevant_ids": [
+      "model_evaluation"
+    ]
+  },
+  {
+    "id": 21,
+    "difficulty": "hard",
+    "text": "I need a number as an answer, not a category",
+    "relevant_ids": [
+      "linear_model"
+    ]
+  },
+  {
+    "id": 22,
+    "difficulty": "hard",
+    "text": "my system scores perfectly on old data but messes up on new ones",
+    "relevant_ids": [
+      "common_pitfalls",
+      "model_evaluation"
+    ]
+  },
+  {
+    "id": 23,
+    "difficulty": "hard",
+    "text": "understanding which input features affect predictions the most",
+    "relevant_ids": [
+      "partial_dependence",
+      "permutation_importance",
+      "inspection"
+    ]
+  },
+  {
+    "id": 24,
+    "difficulty": "hard",
+    "text": "turning written sentences into numeric arrays",
+    "relevant_ids": [
+      "feature_extraction"
+    ]
+  },
+  {
+    "id": 25,
+    "difficulty": "hard",
+    "text": "detecting unusual or outlier samples in a dataset",
+    "relevant_ids": [
+      "outlier_detection",
+      "covariance",
+      "neighbors"
+    ]
+  },
+  {
+    "id": 26,
+    "difficulty": "hard",
+    "text": "boiling down a large set of measurements to its essence",
+    "relevant_ids": [
+      "decomposition",
+      "manifold"
+    ]
+  },
+  {
+    "id": 27,
+    "difficulty": "hard",
+    "text": "automatically building a flowchart from data",
+    "relevant_ids": [
+      "tree"
+    ]
+  },
+  {
+    "id": 28,
+    "difficulty": "hard",
+    "text": "guessing what category something belongs to",
+    "relevant_ids": [
+      "multiclass"
+    ]
+  },
+  {
+    "id": 29,
+    "difficulty": "hard",
+    "text": "experimenting with many variants and picking the winner",
+    "relevant_ids": [
+      "grid_search"
+    ]
+  },
+  {
+    "id": 30,
+    "difficulty": "hard",
+    "text": "adjusting predicted scores so they match reality",
+    "relevant_ids": [
+      "calibration"
+    ]
+  }
+]

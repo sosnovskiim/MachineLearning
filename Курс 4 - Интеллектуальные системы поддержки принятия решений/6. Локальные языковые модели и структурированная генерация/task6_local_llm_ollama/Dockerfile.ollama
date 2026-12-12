@@ -1,0 +1,4 @@
+FROM ollama/ollama
+USER root
+COPY kaspersky-ca.cer /usr/local/share/ca-certificates/kaspersky-ca.crt
+RUN update-ca-certificates
